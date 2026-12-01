@@ -1,0 +1,17 @@
+version=2.49.0
+ok=1
+ko=2
+ignored=0
+okFiles="tiles-maven-plugin-2.49.0.pom"
+koFiles="tiles-maven-plugin-2.49.0.jar tiles-maven-plugin-2.49.0-sources.jar"
+ignoredFiles=""
+reference_java_version="27 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
+# diffoscope target/reference/io.repaint.maven/tiles-maven-plugin-2.49.0.jar target/tiles-maven-plugin-2.49.0.jar
+# diffoscope target/reference/io.repaint.maven/tiles-maven-plugin-2.49.0-sources.jar target/tiles-maven-plugin-2.49.0-sources.jar
+stabilize_ok=2
+stabilize_ko=0
+stabilize_ignored=0
+stabilize_okFiles="tiles-maven-plugin-2.49.0.jar.stabilized tiles-maven-plugin-2.49.0-sources.jar.stabilized"
+stabilize_koFiles=""
+stabilize_ignoredFiles=""

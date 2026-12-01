@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Tiles Maven Plugin
+group-id=io.repaint.maven
+artifact-id=tiles-maven-plugin
+version=2.49.0
+
+# source information
+source.scm.uri=scm:git:git@github.com:repaint-io/maven-tiles
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=27.0.1.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.16
+
+# output
+
+outputs.0.groupId=io.repaint.maven
+outputs.0.filename=tiles-maven-plugin-2.49.0.pom
+outputs.0.length=16246
+outputs.0.checksums.sha512=7e147d4161aa870cb0d87b3235d7dc179c12517bae9b4307c3b2d3a3fe33db6b82578e306675a313208afd1e96dcaec6c50beb7d7a7dcc1e0665afaff3e6e100
+
+outputs.1.groupId=io.repaint.maven
+outputs.1.filename=tiles-maven-plugin-2.49.0.jar
+outputs.1.length=118719
+outputs.1.checksums.sha512=c01711f5759d08b654b80404b8b78e2281ac85173f7fceea4a5a6efcc96374ba7a57fc7f01d62b455ca690dff96a435eef8c69ec6dbf084901ec1ecdaa75da73
+
+outputs.2.groupId=io.repaint.maven
+outputs.2.filename=tiles-maven-plugin-2.49.0-sources.jar
+outputs.2.length=32054
+outputs.2.checksums.sha512=0c0f8123fdfebb02f1d4add8ec192c7a9ea0a650a9c9ff83e8383c5f34daf8a1c50a06f73a5e500bf2aa497d402e55127e2529737d26534277a4585c5d97344a
