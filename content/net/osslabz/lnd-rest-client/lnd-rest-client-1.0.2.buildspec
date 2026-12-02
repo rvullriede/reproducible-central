@@ -6,7 +6,7 @@ version=1.0.2
 gitRepo=https://github.com/osslabz/${artifactId}.git
 gitTag=${version}
 
-tool=mvn
+tool=mvn-3.9.16
 jdk=25
 newline=lf
 #umask=022

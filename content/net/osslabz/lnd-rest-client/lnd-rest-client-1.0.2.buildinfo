@@ -14,15 +14,15 @@ source.scm.tag=1.0.2
 build-tool=mvn
 
 # effective build environment information
-java.version=25.0.4.1
+java.version=25.0.5.1
 java.vendor=Azul Systems, Inc.
 os.name=Linux
-os.version=6.17.0-1022-azure
+os.version=6.12.100+deb13-amd64
 os.arch=amd64
 line.separator=\n
 
 # Maven rebuild instructions and effective environment
-mvn.version=3.6.3
+mvn.version=3.9.16
 
 # output
 
@@ -33,10 +33,10 @@ outputs.0.checksums.sha512=caf41012112e87c88c0ea550fb2d031eac57a8bfa4378dddc53fa
 
 outputs.1.groupId=net.osslabz
 outputs.1.filename=lnd-rest-client-1.0.2.jar
-outputs.1.length=1255256
-outputs.1.checksums.sha512=abb43d27ee1a01c6154fccdd43e899c395e81c4f7e90be3f2ad74bb7062025811756a28fd97b1d3946137945999ce74157eed2d9b69d98e73490708ddb85824c
+outputs.1.length=1255187
+outputs.1.checksums.sha512=70fec463565193a89482c6a3025e0b4ef40f02de810a1275ec014d605e5ed585ab036094f15c1a17d102c01ea5dde3959ed74c8f29ab148df141ba6b9a3f67cd
 
 outputs.2.groupId=net.osslabz
 outputs.2.filename=lnd-rest-client-1.0.2-sources.jar
-outputs.2.length=653759
-outputs.2.checksums.sha512=7a49fc753504a7c1a1bf6226ae7540360a9cc2afb4935489d56c83750a73f7d53b0225420e557a669a8851e92484675b6ddc34744c9b218817855ab45524fbe5
+outputs.2.length=653413
+outputs.2.checksums.sha512=21121160eba1102c9484d0bb149c7e1ab05c649038029441ab01dcf9761505c7e7ea44f06ce920a253f998f8f39e2f42c6138f07de407c18a710e7c3628d7d41
